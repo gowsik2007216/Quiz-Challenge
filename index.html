@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Title shown in browser tab -->
+  <title>Quiz Challenge Game</title>
+
+  <!-- Connecting external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= START SCREEN ================= -->
+  <!-- This screen is visible when the game loads -->
+  <div id="startScreen" class="screen">
+    <h1>Quiz Challenge</h1>
+    <p>Test your knowledge before time runs out!</p>
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <!-- ================= GAME SCREEN ================= -->
+  <!-- This screen appears when quiz starts -->
+  <div id="gameScreen" class="screen hidden">
+
+    <!-- Score and Timer section -->
+    <div class="top-bar">
+      <p>Score: <span id="score">0</span></p>
+      <p>Time: <span id="time">30</span> sec</p>
+    </div>
+
+    <!-- Question will be displayed here -->
+    <h2 id="question"></h2>
+
+    <!-- Answer options -->
+    <div id="options">
+      <button class="optionBtn"></button>
+      <button class="optionBtn"></button>
+      <button class="optionBtn"></button>
+      <button class="optionBtn"></button>
+    </div>
+  </div>
+
+  <!-- ================= GAME OVER SCREEN ================= -->
+  <!-- This screen appears when quiz ends -->
+  <div id="gameOverScreen" class="screen hidden">
+    <h1>Game Over</h1>
+    <p>Your Final Score: <span id="finalScore"></span></p>
+    <button id="restartBtn">Play Again</button>
+  </div>
+
+  <!-- Connecting JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>
